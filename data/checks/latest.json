@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T06:32:49Z",
+ "generated": "2026-12-06T06:20:43Z",
  "latest": {
   "pravo-kaluga|russia/kaluga/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1569,
     "source_in_scope": 1569
    },
-   "check_id": "ru-pravo-kaluga-20261205T053846Z",
+   "check_id": "ru-pravo-kaluga-20261206T053644Z",
    "commits": null,
    "corpus": "russia/kaluga/acts",
    "error": null,
-   "finished": "2026-12-05T05:39:29Z",
+   "finished": "2026-12-06T05:37:23Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region40: 1569 law-type documents listed (every page read); 1569 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1569 law-type documents in block region40; newest published 2026-11-26",
    "source": "pravo-kaluga",
-   "started": "2026-12-05T05:38:46Z",
+   "started": "2026-12-06T05:36:44Z",
    "unexplained": 0,
    "update": {
     "parts": []
