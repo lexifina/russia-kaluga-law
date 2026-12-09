@@ -1,6 +1,6 @@
 # Kaluga Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 13 versions, from 2026-01-01 (latest in force: 2026-11-26) · <http://publication.pravo.gov.ru/documents/block/region40>
+Законы 2026 · 15 versions, from 2026-01-01 (latest in force: 2026-12-09) · <http://publication.pravo.gov.ru/documents/block/region40>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -106,6 +106,8 @@
 | Закон № 199-ОЗ | [199-oz.md](199-oz.md) | 1 | 2026-11-26 |
 | Закон № 200-ОЗ | [200-oz.md](200-oz.md) | 1 | 2026-11-26 |
 | Закон № 201-ОЗ | [201-oz.md](201-oz.md) | 1 | 2026-11-26 |
+| Закон № 202-ОЗ | [202-oz.md](202-oz.md) | 1 | 2026-12-09 |
+| Закон № 203-ОЗ | [203-oz.md](203-oz.md) | 1 | 2026-12-08 |
 | Закон № 55-ОЗ | [55-oz.md](55-oz.md) | 0 |  |
 | Закон № 56-ОЗ | [56-oz.md](56-oz.md) | 0 |  |
 | Закон № 57-ОЗ | [57-oz.md](57-oz.md) | 0 |  |
