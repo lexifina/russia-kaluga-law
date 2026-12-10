@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:09:29Z",
+ "generated": "2026-12-10T01:05:16Z",
  "latest": {
   "pravo-kaluga|russia/kaluga/acts": {
    "attempt": 1,
@@ -13,32 +13,25 @@
    },
    "census": {
     "checked": 1571,
-    "current": 1569,
+    "current": 1571,
     "gone": 0,
-    "held": 1569,
-    "newest_in_repo": "2026-11-26",
-    "pending": 2,
-    "repo": 1569,
+    "held": 1571,
+    "newest_in_repo": "2026-12-09",
+    "pending": 0,
+    "repo": 1571,
     "source_in_scope": 1571
    },
-   "check_id": "ru-pravo-kaluga-20261209T152327Z",
-   "commits": {
-    "count": 3,
-    "from": "f6b29c136893e22d582f5e93b333566a90201054",
-    "to": "528f3fec480438ec096b2a23c1c5ea070f02dd49"
-   },
+   "check_id": "ru-pravo-kaluga-20261210T001542Z",
+   "commits": null,
    "corpus": "russia/kaluga/acts",
    "error": null,
-   "finished": "2026-12-09T15:24:15Z",
+   "finished": "2026-12-10T00:16:24Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region40: 1571 law-type documents listed (every page read); 1569 held here; 2 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region40: 1571 law-type documents listed (every page read); 1571 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "4000202612080007",
-     "4000202612090001"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -46,29 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "4000202612080007",
-     "4000202612090001"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "1571 law-type documents in block region40; newest published 2026-12-09",
    "source": "pravo-kaluga",
-   "started": "2026-12-09T15:23:27Z",
+   "started": "2026-12-10T00:15:42Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 2,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261209-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
