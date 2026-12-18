@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-17T15:09:02Z",
+ "generated": "2026-12-18T23:42:25Z",
  "latest": {
   "pravo-kaluga|russia/kaluga/acts": {
-   "attempt": 8,
+   "attempt": 5,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-kaluga-20261217T150450Z",
+   "check_id": "ru-pravo-kaluga-20261218T233806Z",
    "commits": null,
    "corpus": "russia/kaluga/acts",
-   "error": "RuntimeError: russia-kaluga-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-17T15:04:52Z",
+   "error": "RuntimeError: git fetch -q --filter=blob:none (russia-kaluga-law): fatal: unable to access 'https://github.com/lexifina/russia-kaluga-law.git/': Could not resolve host: github.com\n",
+   "finished": "2026-12-18T23:38:08Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-kaluga",
-   "started": "2026-12-17T15:04:50Z",
+   "started": "2026-12-18T23:38:06Z",
    "unexplained": 0,
    "verify": null
   }
