@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-22T15:08:39Z",
+ "generated": "2026-12-26T21:13:07Z",
  "latest": {
   "pravo-kaluga|russia/kaluga/acts": {
-   "attempt": 9,
+   "attempt": 1,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-kaluga-20261222T150449Z",
+   "check_id": "ru-pravo-kaluga-20261226T210947Z",
    "commits": null,
    "corpus": "russia/kaluga/acts",
    "error": "RuntimeError: russia-kaluga-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-22T15:04:57Z",
+   "finished": "2026-12-26T21:09:49Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-kaluga",
-   "started": "2026-12-22T15:04:49Z",
+   "started": "2026-12-26T21:09:47Z",
    "unexplained": 0,
    "verify": null
   }
