@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Kaluga Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-26 21:09 UTC, Kaluga Oblast: Official Internet Portal of Legal Information (region40): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-29 15:04 UTC, Kaluga Oblast: Official Internet Portal of Legal Information (region40): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 15:04](checks/2026-12.md#ru-pravo-kaluga-20261229t150443z) | pravo-kaluga | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 14:04](checks/2026-12.md#ru-pravo-kaluga-20261229t140448z) | pravo-kaluga | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 13:04](checks/2026-12.md#ru-pravo-kaluga-20261229t130441z) | pravo-kaluga | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 12:05](checks/2026-12.md#ru-pravo-kaluga-20261229t120521z) | pravo-kaluga | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 11:04](checks/2026-12.md#ru-pravo-kaluga-20261229t110438z) | pravo-kaluga | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 10:04](checks/2026-12.md#ru-pravo-kaluga-20261229t100440z) | pravo-kaluga | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 08:04](checks/2026-12.md#ru-pravo-kaluga-20261229t080440z) | pravo-kaluga | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 05:11](checks/2026-12.md#ru-pravo-kaluga-20261229t051100z) | pravo-kaluga | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-26 21:09](checks/2026-12.md#ru-pravo-kaluga-20261226t210947z) | pravo-kaluga | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 08:04](checks/2026-12.md#ru-pravo-kaluga-20261223t080448z) | pravo-kaluga | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 05:10](checks/2026-12.md#ru-pravo-kaluga-20261223t051054z) | pravo-kaluga | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +128,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-02 05:29](checks/2026-12.md#ru-pravo-kaluga-20261202t052946z) | pravo-kaluga | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-01 05:29](checks/2026-12.md#ru-pravo-kaluga-20261201t052939z) | pravo-kaluga | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-30 05:25](checks/2026-11.md#ru-pravo-kaluga-20261130t052506z) | pravo-kaluga | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-29 05:25](checks/2026-11.md#ru-pravo-kaluga-20261129t052553z) | pravo-kaluga | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-28 05:32](checks/2026-11.md#ru-pravo-kaluga-20261128t053255z) | pravo-kaluga | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-27 05:23](checks/2026-11.md#ru-pravo-kaluga-20261127t052355z) | pravo-kaluga | 11 | 14 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-kaluga-law/compare/3534998a6804...334037b45490) |
 
 ## Check it yourself
 
